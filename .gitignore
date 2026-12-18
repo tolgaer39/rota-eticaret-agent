@@ -1,0 +1,16 @@
+.env
+*.log
+*.db*
+*.sqlite*
+__pycache__/
+.pytest_cache/
+.venv/
+.cache/
+*.tmp
+Rota-Tolga-Ergun.zip
+logs/
+eval/*.csv
+*.pyc
+
+
+Final_Odev.txt

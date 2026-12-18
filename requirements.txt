@@ -1,0 +1,14 @@
+streamlit==1.58.0
+langgraph==1.2.18
+langchain-ollama==1.1.0
+faiss-cpu==1.15.1
+PyYAML==6.0.3
+python-dotenv
+pytest==9.0.3
+cryptography>=45
+httpx>=0.28
+pandas>=2
+numpy>=2
+
+langchain-groq==1.0.1
+groq==1.7.0
