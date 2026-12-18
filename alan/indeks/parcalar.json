@@ -1,0 +1,52 @@
+{
+ "embed_model": "bge-m3",
+ "chunk": 400,
+ "ortusme": 50,
+ "olusturma": "2026-12-18T20:18:15",
+ "parcalar": [
+  {
+   "kaynak": "siparis/kargo.md#kargo",
+   "dosya": "siparis/kargo.md",
+   "baslik": "kargo",
+   "dokuman": "kargo",
+   "kategori": "siparis",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-18",
+   "parca_no": 1,
+   "metin": "Tahmini teslim tarihi geçince inceleme talep edebilirsiniz."
+  },
+  {
+   "kaynak": "iade/iade.md#iade",
+   "dosya": "iade/iade.md",
+   "baslik": "iade",
+   "dokuman": "iade",
+   "kategori": "iade",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-18",
+   "parca_no": 1,
+   "metin": "Teslimden itibaren 14 gün içinde iade başvurusu yapılabilir. Operatör onayı gerekir."
+  },
+  {
+   "kaynak": "iade/iptal.md#iptal",
+   "dosya": "iade/iptal.md",
+   "baslik": "iptal",
+   "dokuman": "iptal",
+   "kategori": "iade",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-18",
+   "parca_no": 1,
+   "metin": "Yalnız hazırlanan siparişler iptal edilebilir. Gecikmiş kargolar için inceleme açılabilir."
+  },
+  {
+   "kaynak": "stok/stok.md#stok",
+   "dosya": "stok/stok.md",
+   "baslik": "stok",
+   "dokuman": "stok",
+   "kategori": "stok",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-18",
+   "parca_no": 1,
+   "metin": "Stok bilgisi anlıktır. Sorgu ürün ayırmaz."
+  }
+ ]
+}

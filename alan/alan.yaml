@@ -1,0 +1,24 @@
+ad: eticaret
+kurum: Rota
+kurum_in: Rota'nın
+kurallar: kurallar.md
+uslup: uslup.md
+prosedur_klasoru: prosedurler
+test_seti: test_seti.csv
+kategoriler:
+  siparis:
+    aciklama: Sipariş durumu, tahmini teslim, kargo takibi ve gecikme bilgileri
+    araclar: [siparis_bilgisi, prosedur_ara]
+  iade:
+    aciklama: İade uygunluğu ve sipariş iptal başvurularının değerlendirilmesi
+    araclar: [siparis_bilgisi, prosedur_ara]
+  stok:
+    aciklama: Katalog ürünlerinin mevcut stok miktarını sorgulama
+    araclar: [stok_bilgisi, prosedur_ara]
+ajana_gitmeyenler:
+  guvenlik: {aciklama: Yetkisiz erişim, davranis: reddet}
+  diger: {aciklama: Alan dışı, davranis: kapsam_disi}
+araclar:
+  siparis_bilgisi: {aciklama: Oturumdaki müşterinin sipariş ve teslimat bilgilerini getirir. KULLANMA - başkasının siparişleri, veri: veri/siparis.json}
+  stok_bilgisi: {aciklama: Ürün adıyla mevcut stok miktarını getirir. KULLANMA - sipariş takibi, veri: veri/stok.json}
+

@@ -1,0 +1,27 @@
+[
+  {
+    "kullanici_no": "M001",
+    "urun": "Kulaklık",
+    "adet": 15
+  },
+  {
+    "kullanici_no": "M001",
+    "urun": "Klavye",
+    "adet": 0
+  },
+  {
+    "kullanici_no": "M001",
+    "urun": "Termos",
+    "adet": 7
+  },
+  {
+    "kullanici_no": "M001",
+    "urun": "Monitör",
+    "adet": 3
+  },
+  {
+    "kullanici_no": "M001",
+    "urun": "Mouse",
+    "adet": 24
+  }
+]

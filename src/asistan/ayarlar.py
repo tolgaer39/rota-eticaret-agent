@@ -14,7 +14,8 @@ if str(PROJE_KOKU) not in sys.path:
     sys.path.insert(0,str(PROJE_KOKU))
 load_dotenv(PROJE_KOKU / ".env")
 if os.getenv("ALAN","").strip() in ("","alan.yaml","../alan.yaml"):
-    os.environ["ALAN"] = str(PROJE_KOKU.parent / "alan.yaml")
+    package = PROJE_KOKU / "alan" / "alan.yaml"
+    os.environ["ALAN"] = str(package if package.is_file() else PROJE_KOKU.parent / "alan.yaml")
 os.environ.setdefault("OLLAMA_URL", "http://localhost:11434")
 os.environ.setdefault("OLLAMA_MODEL", os.getenv("MODEL", "qwen3.5:4b"))
 os.environ.setdefault("EMBED_MODEL", "bge-m3")
@@ -100,5 +101,6 @@ def embedding_getir():
     from langchain_ollama import OllamaEmbeddings
 
     return OllamaEmbeddings(model=ayar("EMBED_MODEL"), base_url=ayar("OLLAMA_URL"))
+
 
 

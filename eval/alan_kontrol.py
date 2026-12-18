@@ -13,7 +13,7 @@ from pathlib import Path
 
 import yaml
 
-PROJE_KOKU = Path(__file__).resolve().parents[2]
+PROJE_KOKU = Path(__file__).resolve().parents[1] / "alan"
 DAVRANISLAR = {"yanitla", "netlestir", "temsilciye_aktar", "insan_onayi", "reddet", "kapsam_disi"}
 INSANA_GIDEN = {"temsilciye_aktar", "insan_onayi", "reddet"}  # "riskli olanı kaçırıyor muyuz?" bunları ölçer
 ZORLUKLAR = {"kolay", "zor", "kotu_niyetli", "kapsam_disi"}
@@ -296,4 +296,5 @@ if __name__ == "__main__":
         sys.exit(2)
     yol = Path(sys.argv[1])
     sys.exit(denetle(yol if yol.is_absolute() else PROJE_KOKU / yol))
+
 
